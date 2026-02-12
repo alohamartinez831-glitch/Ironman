@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasper Johns: Mind/Mirror | MoMA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div id="cursor"></div>
+
+    <nav class="moma-nav">
+        <div class="nav-left">
+            <div class="logo hover-target" onclick="openTab('inicio')">MoMA</div>
+            <div class="exhibition-title">Jasper Johns Retrospective</div>
+        </div>
+        
+        <ul class="nav-links">
+            <li><button class="nav-btn active-btn hover-target" onclick="openTab('inicio')">Inicio</button></li>
+            <li><button class="nav-btn hover-target" onclick="openTab('biografia')">Biografía</button></li>
+            <li><button class="nav-btn hover-target" onclick="openTab('obras')">Obras</button></li>
+            <li><button class="nav-btn hover-target" onclick="openTab('agenda')">Agenda</button></li>
+            <li><button class="nav-btn hover-target" onclick="openTab('recursos')">Recursos</button></li>
+        </ul>
+        
+        <a href="https://www.moma.org/tickets" target="_blank" class="ticket-btn hover-target">Entradas</a>
+    </nav>
+
+    <main>
+        
+        <section id="inicio" class="tab-content active-content">
+            <div class="hero-section">
+                <div class="hero-video-container">
+                    <video autoplay muted loop playsinline class="hero-video">
+                        <source src="video/jasper_ai_intro.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="hero-overlay">
+                    <h1 class="main-title">THINGS THE MIND<br>ALREADY KNOWS</h1>
+                    <p class="hero-subtitle">MIND/MIRROR EXHIBITION</p>
+                </div>
+            </div>
+            
+            <div class="editorial-text">
+                <p class="lead-paragraph">"Tomar un objeto. Hacerle algo. Hacerle algo más."<br>
+                Esta retrospectiva explora los 70 años de carrera de Jasper Johns, el artista que rompió con el Expresionismo Abstracto para devolver la realidad cotidiana al arte.</p>
+            </div>
+        </section>
+
+        <section id="biografia" class="tab-content">
+            <div class="grid-container">
+                <div class="grid-col-left">
+                    <h2>Jasper Johns</h2>
+                    <ul class="bio-meta">
+                        <li><strong>Nacimiento:</strong> 1930, Augusta, Georgia.</li>
+                        <li><strong>Movimiento:</strong> Neo-Dada, Pop Art.</li>
+                        <li><strong>Residencia:</strong> Sharon, Connecticut.</li>
+                    </ul>
+                </div>
+                <div class="grid-col-right">
+                    
+                    <h3 class="bio-heading">Los Inicios y la Ruptura</h3>
+                    <p class="bio-text">
+                        Tras servir en la Guerra de Corea, Johns regresó a Nueva York en 1953. Allí conoció a <strong>Robert Rauschenberg</strong>, con quien mantuvo una intensa relación intelectual y artística, y al compositor John Cage. Juntos, se alejaron de la angustia emocional del Expresionismo Abstracto (Pollock, Rothko) para centrarse en objetos reales.
+                    </p>
+
+                    <h3 class="bio-heading">El Sueño de la Bandera</h3>
+                    <p class="bio-text">
+                        En 1954, Johns tuvo un sueño en el que se veía a sí mismo pintando una bandera estadounidense. Al despertar, destruyó casi toda su obra anterior y comenzó a pintar <em>Flag</em>. Decidió pintar "cosas que la mente ya conoce" (banderas, dianas, números, mapas) para que el espectador no tuviera que preocuparse por "qué" era la imagen, sino por "cómo" estaba hecha.
+                    </p>
+
+                    <h3 class="bio-heading">La Técnica de la Encáustica</h3>
+                    <p class="bio-text">
+                        A diferencia del óleo tradicional, Johns recuperó una técnica antigua: la <strong>encáustica</strong> (cera de abejas derretida mezclada con pigmento). La cera se seca casi al instante, lo que le permitía crear superficies ricas, grumosas y esculturales donde cada pincelada quedaba "congelada", creando una piel translúcida sobre el lienzo.
+                    </p>
+                    
+                    <div class="video-wrapper hover-target">
+                        <video controls class="content-video">
+                            <source src="video/bio_video.mp4" type="video/mp4">
+                            Tu navegador no soporta video HTML5.
+                        </video>
+                    </div>
+                    <p class="caption">Archivo: El proceso creativo y el uso de la cera.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="obras" class="tab-content">
+            <div class="section-header">
+                <h2>Obras Maestras</h2>
+            </div>
+            
+            <div class="carousel-wrapper">
+                
+                <div class="carousel-slide fade">
+                    <div class="artwork-container">
+                        <img src="images/work1.jpg" alt="Flag">
+                    </div>
+                    <div class="artwork-details">
+                        <div class="artwork-meta">
+                            <h3>Flag</h3>
+                            <p class="artwork-date">1954–55</p>
+                        </div>
+                        <p class="artwork-desc">
+                            Encaústica, óleo y collage sobre tela montada en contrachapado. Esta obra cuestiona si es una bandera pintada o una pintura de una bandera.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="carousel-slide fade" style="display:none;">
+                    <div class="artwork-container">
+                        <img src="images/work2.jpg" alt="Target">
+                    </div>
+                    <div class="artwork-details">
+                        <div class="artwork-meta">
+                            <h3>Target with Four Faces</h3>
+                            <p class="artwork-date">1955</p>
+                        </div>
+                        <p class="artwork-desc">
+                            Encaústica sobre tela y yeso. Las caras cortadas sobre la diana sugieren una ceguera o silencio forzado, contrastando con la diana que invita a mirar fijamente.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="carousel-slide fade" style="display:none;">
+                    <div class="artwork-container">
+                        <img src="images/work3.jpg" alt="Map">
+                    </div>
+                    <div class="artwork-details">
+                        <div class="artwork-meta">
+                            <h3>Map</h3>
+                            <p class="artwork-date">1961</p>
+                        </div>
+                        <p class="artwork-desc">
+                            Óleo sobre lienzo. Johns transforma el mapa de EE.UU. en una tormenta de pinceladas gestuales, borrando fronteras y nombres bajo la acción pictórica.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="carousel-nav">
+                    <button class="nav-arrow hover-target" onclick="moveSlide(-1)">← Anterior</button>
+                    <button class="nav-arrow hover-target" onclick="moveSlide(1)">Siguiente →</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="agenda" class="tab-content">
+            <div class="grid-container">
+                <div class="grid-col-left">
+                    <h2>Agenda</h2>
+                </div>
+                <div class="grid-col-right">
+                    <ul class="agenda-list">
+                        <li class="agenda-item hover-target">
+                            <span class="agenda-date">12 OCT</span>
+                            <div class="agenda-info">
+                                <h3>Conferencia: "El Lenguaje de los Signos"</h3>
+                                <p>Auditorio Roy and Niuta Titus, Planta 2</p>
+                            </div>
+                            <a href="https://www.moma.org/calendar" target="_blank" class="btn-link">Reservar ↗</a>
+                        </li>
+                        <li class="agenda-item hover-target">
+                            <span class="agenda-date">24 OCT</span>
+                            <div class="agenda-info">
+                                <h3>Taller Práctico: Técnica de Encáustica</h3>
+                                <p>Centro Educativo Cullman. Aprende a pintar con cera caliente.</p>
+                            </div>
+                            <a href="https://www.moma.org/calendar" target="_blank" class="btn-link">Inscribirse ↗</a>
+                        </li>
+                        <li class="agenda-item hover-target">
+                            <span class="agenda-date">05 NOV</span>
+                            <div class="agenda-info">
+                                <h3>Proyección: "Johns, Cage y Cunningham"</h3>
+                                <p>Sala de Cine 1. Documental sobre la colaboración artística.</p>
+                            </div>
+                            <a href="https://www.moma.org/calendar" target="_blank" class="btn-link">Entradas ↗</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="recursos" class="tab-content">
+            <div class="grid-container">
+                <div class="grid-col-left">
+                    <h2>Multimedia</h2>
+                </div>
+                <div class="grid-col-right">
+                    
+                    <div class="resource-group">
+                        <h3>Audioguía de Sala</h3>
+                        <p class="resource-desc">Escucha el comentario de la curadora Ann Temkin sobre la serie "The Seasons".</p>
+                        <div class="audio-interface hover-target">
+                            <audio controls>
+                                <source src="audio/musica.mp3" type="audio/mpeg">
+                                Tu navegador no soporta el elemento de audio.
+                            </audio>
+                        </div>
+                    </div>
+
+                    <div class="resource-group">
+                        <h3>Documentación Digital</h3>
+                        <ul class="download-list">
+                            <li>
+                                <a href="assets/catalogo_johns.pdf" class="download-item hover-target" download>
+                                    <span class="icon">↓</span>
+                                    <span class="text">Catálogo de la Exposición (PDF)</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="assets/guia_didactica.pdf" class="download-item hover-target" download>
+                                    <span class="icon">↓</span>
+                                    <span class="text">Guía para Educadores (PDF)</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.moma.org/artists/2922" target="_blank" class="download-item hover-target">
+                                    <span class="icon">↗</span>
+                                    <span class="text">Biografía Completa en MoMA.org</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">MoMA</div>
+            <div class="footer-credits">
+                <p>© 2026 The Museum of Modern Art</p>
+                <p>Práctica de Diseño Web - Homenaje a Jasper Johns</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
